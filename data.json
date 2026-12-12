@@ -1,0 +1,1726 @@
+{
+ "updated": "2026-12-12T11:02:15.058033",
+ "movie": "The Odyssey",
+ "venues": {
+  "0347": {
+   "name": "Hacienda Stadium 20 IMAX & RPX",
+   "city": "Dublin",
+   "state": "CA",
+   "slug": "hacienda-stadium-20-imax-rpx-0347"
+  },
+  "1010": {
+   "name": "Irvine Spectrum 20 IMAX & RPX",
+   "city": "Irvine",
+   "state": "CA",
+   "slug": "irvine-spectrum-20-imax-rpx-1010"
+  },
+  "1026": {
+   "name": "Ontario Palace 22 IMAX & RPX",
+   "city": "Ontario",
+   "state": "CA",
+   "slug": "ontario-palace-22-imax-rpx-1026"
+  },
+  "0701": {
+   "name": "Regal Mall of Georgia IMAX",
+   "city": "Buford",
+   "state": "GA",
+   "slug": "regal-mall-of-georgia-imax-0701"
+  },
+  "1329": {
+   "name": "REG King of Prussia 4DX & IMAX",
+   "city": "King Of Prussia",
+   "state": "PA",
+   "slug": "reg-king-of-prussia-4dx-imax-1329"
+  },
+  "0615": {
+   "name": "Regal Opry Mills 4DX & IMAX",
+   "city": "Nashville",
+   "state": "TN",
+   "slug": "regal-opry-mills-4dx-imax-0615"
+  },
+  "1042": {
+   "name": "Long Beach Stadium 26 & IMAX",
+   "city": "Long Beach",
+   "state": "CA",
+   "slug": "long-beach-stadium-26-imax-1042"
+  },
+  "1550": {
+   "name": "Colorado Mills 16 IMAX & RPX",
+   "city": "Lakewood",
+   "state": "CO",
+   "slug": "colorado-mills-16-imax-rpx-1550"
+  },
+  "0734": {
+   "name": "Waterford Lakes Stm 20 & IMAX",
+   "city": "Orlando",
+   "state": "FL",
+   "slug": "waterford-lakes-stm-20-imax-0734"
+  },
+  "1346": {
+   "name": "Atlantic Sta Stm 18 IMAX & RPX",
+   "city": "Atlanta",
+   "state": "GA",
+   "slug": "atlantic-sta-stm-18-imax-rpx-1346"
+  },
+  "0297": {
+   "name": "New Roc City Stm 18 IMAX & RPX",
+   "city": "New Rochelle",
+   "state": "NY",
+   "slug": "new-roc-city-stm-18-imax-rpx-0297"
+  },
+  "0652": {
+   "name": "Bridgeport Stadium 18 & IMAX",
+   "city": "Tigard",
+   "state": "OR",
+   "slug": "bridgeport-stadium-18-imax-0652"
+  },
+  "0385": {
+   "name": "Downingtown Stadium 16 & IMAX",
+   "city": "Downingtown",
+   "state": "PA",
+   "slug": "downingtown-stadium-16-imax-0385"
+  },
+  "0379": {
+   "name": "Warrington Stadium 22 & IMAX",
+   "city": "Warrington",
+   "state": "PA",
+   "slug": "warrington-stadium-22-imax-0379"
+  }
+ },
+ "good_now": [
+  {
+   "when": "2026-12-12T11:20:00",
+   "theatre": "Colorado Mills 16 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 222,
+   "rows": {
+    "S": 10,
+    "R": 10,
+    "Q": 26,
+    "P": 25,
+    "O": 18,
+    "N": 19,
+    "M": 18,
+    "L": 19,
+    "K": 17,
+    "J": 21,
+    "I": 14,
+    "H": 25
+   }
+  },
+  {
+   "when": "2026-12-12T11:55:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 54,
+   "rows": {
+    "H": 7,
+    "G": 14,
+    "F": 9,
+    "E": 8,
+    "D": 16
+   }
+  },
+  {
+   "when": "2026-12-12T12:00:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 251,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 18,
+    "Q": 22,
+    "P": 22,
+    "O": 22,
+    "N": 20,
+    "M": 13,
+    "L": 10,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24
+   }
+  },
+  {
+   "when": "2026-12-12T13:45:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 99,
+   "rows": {
+    "K": 8,
+    "J": 16,
+    "I": 15,
+    "H": 16,
+    "G": 12,
+    "F": 11,
+    "E": 21
+   }
+  },
+  {
+   "when": "2026-12-12T14:00:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 3,
+   "rows": {
+    "E": 1,
+    "D": 2
+   }
+  },
+  {
+   "when": "2026-12-12T14:00:00",
+   "theatre": "Bridgeport Stadium 18 & IMAX",
+   "fmt": "IMAX",
+   "good": 75,
+   "rows": {
+    "Q": 5,
+    "P": 7,
+    "O": 14,
+    "N": 5,
+    "M": 9,
+    "L": 8,
+    "K": 9,
+    "J": 12,
+    "I": 6
+   }
+  },
+  {
+   "when": "2026-12-12T14:05:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 13,
+   "rows": {
+    "H": 1,
+    "G": 1,
+    "F": 1,
+    "E": 2,
+    "D": 8
+   }
+  },
+  {
+   "when": "2026-12-12T14:10:00",
+   "theatre": "Warrington Stadium 22 & IMAX",
+   "fmt": "IMAX",
+   "good": 173,
+   "rows": {
+    "O": 7,
+    "N": 14,
+    "M": 23,
+    "L": 20,
+    "K": 17,
+    "J": 18,
+    "I": 16,
+    "H": 18,
+    "G": 20,
+    "F": 20
+   }
+  },
+  {
+   "when": "2026-12-12T14:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 44,
+   "rows": {
+    "K": 1,
+    "J": 2,
+    "I": 1,
+    "H": 4,
+    "G": 6,
+    "F": 13,
+    "E": 17
+   }
+  },
+  {
+   "when": "2026-12-12T15:10:00",
+   "theatre": "Colorado Mills 16 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 235,
+   "rows": {
+    "S": 10,
+    "R": 10,
+    "Q": 26,
+    "P": 26,
+    "O": 21,
+    "N": 21,
+    "M": 20,
+    "L": 20,
+    "K": 21,
+    "J": 21,
+    "I": 14,
+    "H": 25
+   }
+  },
+  {
+   "when": "2026-12-12T18:00:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 115,
+   "rows": {
+    "M": 18,
+    "L": 17,
+    "K": 17,
+    "J": 14,
+    "I": 10,
+    "H": 13,
+    "G": 13,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-12T18:00:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 103,
+   "rows": {
+    "J": 11,
+    "I": 20,
+    "H": 11,
+    "G": 17,
+    "F": 19,
+    "E": 25
+   }
+  },
+  {
+   "when": "2026-12-12T18:00:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 5,
+   "rows": {
+    "G": 1,
+    "F": 1,
+    "E": 2,
+    "D": 1
+   }
+  },
+  {
+   "when": "2026-12-12T18:25:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 132,
+   "rows": {
+    "M": 19,
+    "L": 22,
+    "K": 18,
+    "J": 15,
+    "I": 17,
+    "H": 16,
+    "G": 12,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-12T18:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 14,
+   "rows": {
+    "J": 1,
+    "I": 1,
+    "H": 1,
+    "G": 3,
+    "F": 2,
+    "E": 6
+   }
+  },
+  {
+   "when": "2026-12-12T18:50:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 55,
+   "rows": {
+    "H": 7,
+    "G": 14,
+    "F": 14,
+    "E": 11,
+    "D": 9
+   }
+  },
+  {
+   "when": "2026-12-12T19:00:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 249,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 18,
+    "Q": 22,
+    "P": 22,
+    "O": 22,
+    "N": 18,
+    "M": 13,
+    "L": 10,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24
+   }
+  },
+  {
+   "when": "2026-12-12T19:30:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 77,
+   "rows": {
+    "M": 5,
+    "L": 5,
+    "K": 9,
+    "J": 6,
+    "I": 3,
+    "H": 14,
+    "G": 18,
+    "F": 17
+   }
+  },
+  {
+   "when": "2026-12-12T21:15:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 6,
+   "rows": {
+    "E": 1,
+    "D": 5
+   }
+  },
+  {
+   "when": "2026-12-12T21:30:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 162,
+   "rows": {
+    "K": 12,
+    "J": 26,
+    "I": 29,
+    "H": 24,
+    "G": 23,
+    "F": 18,
+    "E": 30
+   }
+  },
+  {
+   "when": "2026-12-12T21:55:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 28,
+   "rows": {
+    "G": 6,
+    "F": 4,
+    "E": 6,
+    "D": 12
+   }
+  },
+  {
+   "when": "2026-12-12T22:00:00",
+   "theatre": "REG King of Prussia 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 2,
+   "rows": {
+    "H": 1,
+    "F": 1
+   }
+  },
+  {
+   "when": "2026-12-12T22:10:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 176,
+   "rows": {
+    "M": 19,
+    "L": 26,
+    "K": 24,
+    "J": 22,
+    "I": 24,
+    "H": 24,
+    "G": 24,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-12T22:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 104,
+   "rows": {
+    "L": 2,
+    "K": 6,
+    "J": 12,
+    "I": 12,
+    "H": 13,
+    "G": 13,
+    "F": 21,
+    "E": 25
+   }
+  },
+  {
+   "when": "2026-12-13T10:00:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 4,
+   "rows": {
+    "I": 1,
+    "G": 2,
+    "E": 1
+   }
+  },
+  {
+   "when": "2026-12-13T10:05:00",
+   "theatre": "Bridgeport Stadium 18 & IMAX",
+   "fmt": "IMAX",
+   "good": 141,
+   "rows": {
+    "Q": 9,
+    "P": 11,
+    "O": 23,
+    "N": 19,
+    "M": 17,
+    "L": 19,
+    "K": 19,
+    "J": 18,
+    "I": 6
+   }
+  },
+  {
+   "when": "2026-12-13T10:25:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 140,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 25,
+    "G": 24,
+    "F": 25,
+    "E": 23
+   }
+  },
+  {
+   "when": "2026-12-13T11:00:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 66,
+   "rows": {
+    "M": 4,
+    "L": 6,
+    "K": 9,
+    "J": 6,
+    "I": 2,
+    "H": 9,
+    "G": 13,
+    "F": 17
+   }
+  },
+  {
+   "when": "2026-12-13T11:20:00",
+   "theatre": "Colorado Mills 16 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 230,
+   "rows": {
+    "S": 10,
+    "R": 10,
+    "Q": 26,
+    "P": 26,
+    "O": 20,
+    "N": 18,
+    "M": 20,
+    "L": 19,
+    "K": 21,
+    "J": 21,
+    "I": 14,
+    "H": 25
+   }
+  },
+  {
+   "when": "2026-12-13T11:55:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 59,
+   "rows": {
+    "H": 7,
+    "G": 16,
+    "F": 8,
+    "E": 13,
+    "D": 15
+   }
+  },
+  {
+   "when": "2026-12-13T12:00:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 242,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 18,
+    "Q": 22,
+    "P": 20,
+    "O": 22,
+    "N": 20,
+    "M": 13,
+    "L": 10,
+    "K": 20,
+    "J": 24,
+    "I": 24,
+    "H": 21
+   }
+  },
+  {
+   "when": "2026-12-13T12:50:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 121,
+   "rows": {
+    "M": 22,
+    "L": 18,
+    "K": 17,
+    "J": 11,
+    "I": 14,
+    "H": 15,
+    "G": 13,
+    "F": 11
+   }
+  },
+  {
+   "when": "2026-12-13T14:00:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 123,
+   "rows": {
+    "K": 16,
+    "J": 22,
+    "I": 19,
+    "H": 18,
+    "G": 10,
+    "F": 13,
+    "E": 25
+   }
+  },
+  {
+   "when": "2026-12-13T14:00:00",
+   "theatre": "Bridgeport Stadium 18 & IMAX",
+   "fmt": "IMAX",
+   "good": 72,
+   "rows": {
+    "Q": 7,
+    "P": 8,
+    "O": 15,
+    "N": 5,
+    "M": 4,
+    "L": 9,
+    "K": 11,
+    "J": 7,
+    "I": 6
+   }
+  },
+  {
+   "when": "2026-12-13T14:05:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 6,
+   "rows": {
+    "H": 1,
+    "E": 2,
+    "D": 3
+   }
+  },
+  {
+   "when": "2026-12-13T14:10:00",
+   "theatre": "Warrington Stadium 22 & IMAX",
+   "fmt": "IMAX",
+   "good": 166,
+   "rows": {
+    "O": 7,
+    "N": 15,
+    "M": 23,
+    "L": 19,
+    "K": 17,
+    "J": 14,
+    "I": 18,
+    "H": 14,
+    "G": 20,
+    "F": 19
+   }
+  },
+  {
+   "when": "2026-12-13T14:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 14,
+   "rows": {
+    "J": 1,
+    "F": 1,
+    "E": 12
+   }
+  },
+  {
+   "when": "2026-12-13T15:00:00",
+   "theatre": "REG King of Prussia 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 2,
+   "rows": {
+    "D": 2
+   }
+  },
+  {
+   "when": "2026-12-13T15:10:00",
+   "theatre": "Colorado Mills 16 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 224,
+   "rows": {
+    "S": 10,
+    "R": 10,
+    "Q": 26,
+    "P": 26,
+    "O": 21,
+    "N": 19,
+    "M": 17,
+    "L": 18,
+    "K": 19,
+    "J": 19,
+    "I": 14,
+    "H": 25
+   }
+  },
+  {
+   "when": "2026-12-13T18:00:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 137,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 25,
+    "G": 22,
+    "F": 24,
+    "E": 23
+   }
+  },
+  {
+   "when": "2026-12-13T18:00:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 135,
+   "rows": {
+    "K": 16,
+    "J": 19,
+    "I": 19,
+    "H": 17,
+    "G": 20,
+    "F": 14,
+    "E": 30
+   }
+  },
+  {
+   "when": "2026-12-13T18:00:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 7,
+   "rows": {
+    "H": 1,
+    "G": 1,
+    "F": 3,
+    "D": 2
+   }
+  },
+  {
+   "when": "2026-12-13T18:25:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 155,
+   "rows": {
+    "M": 18,
+    "L": 26,
+    "K": 20,
+    "J": 18,
+    "I": 18,
+    "H": 22,
+    "G": 20,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-13T18:30:00",
+   "theatre": "REG King of Prussia 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 1,
+   "rows": {
+    "D": 1
+   }
+  },
+  {
+   "when": "2026-12-13T18:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 30,
+   "rows": {
+    "K": 1,
+    "J": 1,
+    "I": 1,
+    "H": 2,
+    "G": 1,
+    "F": 8,
+    "E": 16
+   }
+  },
+  {
+   "when": "2026-12-13T18:50:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 64,
+   "rows": {
+    "H": 7,
+    "G": 16,
+    "F": 14,
+    "E": 12,
+    "D": 15
+   }
+  },
+  {
+   "when": "2026-12-13T19:00:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 249,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 16,
+    "Q": 22,
+    "P": 22,
+    "O": 22,
+    "N": 22,
+    "M": 13,
+    "L": 10,
+    "K": 22,
+    "J": 24,
+    "I": 24,
+    "H": 24
+   }
+  },
+  {
+   "when": "2026-12-13T19:30:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 86,
+   "rows": {
+    "M": 5,
+    "L": 7,
+    "K": 7,
+    "J": 4,
+    "I": 5,
+    "H": 19,
+    "G": 20,
+    "F": 19
+   }
+  },
+  {
+   "when": "2026-12-13T20:00:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 145,
+   "rows": {
+    "M": 22,
+    "L": 19,
+    "K": 19,
+    "J": 17,
+    "I": 17,
+    "H": 17,
+    "G": 17,
+    "F": 17
+   }
+  },
+  {
+   "when": "2026-12-13T21:15:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 16,
+   "rows": {
+    "G": 1,
+    "F": 2,
+    "E": 2,
+    "D": 11
+   }
+  },
+  {
+   "when": "2026-12-13T21:55:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 66,
+   "rows": {
+    "I": 4,
+    "H": 12,
+    "G": 9,
+    "F": 10,
+    "E": 12,
+    "D": 19
+   }
+  },
+  {
+   "when": "2026-12-13T22:00:00",
+   "theatre": "REG King of Prussia 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 2,
+   "rows": {
+    "G": 1,
+    "D": 1
+   }
+  },
+  {
+   "when": "2026-12-13T22:00:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 194,
+   "rows": {
+    "K": 16,
+    "J": 32,
+    "I": 32,
+    "H": 32,
+    "G": 30,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-13T22:10:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 179,
+   "rows": {
+    "M": 21,
+    "L": 26,
+    "K": 23,
+    "J": 24,
+    "I": 24,
+    "H": 24,
+    "G": 24,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-13T22:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 149,
+   "rows": {
+    "L": 10,
+    "K": 16,
+    "J": 10,
+    "I": 16,
+    "H": 18,
+    "G": 21,
+    "F": 25,
+    "E": 33
+   }
+  },
+  {
+   "when": "2026-12-14T10:10:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 165,
+   "rows": {
+    "I": 18,
+    "H": 31,
+    "G": 30,
+    "F": 30,
+    "E": 28,
+    "D": 28
+   }
+  },
+  {
+   "when": "2026-12-14T10:30:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 198,
+   "rows": {
+    "K": 19,
+    "J": 33,
+    "I": 32,
+    "H": 33,
+    "G": 29,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-14T11:00:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 79,
+   "rows": {
+    "H": 7,
+    "G": 18,
+    "F": 18,
+    "E": 18,
+    "D": 18
+   }
+  },
+  {
+   "when": "2026-12-14T11:00:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 163,
+   "rows": {
+    "M": 7,
+    "L": 11,
+    "K": 22,
+    "J": 6,
+    "I": 16,
+    "H": 35,
+    "G": 34,
+    "F": 32
+   }
+  },
+  {
+   "when": "2026-12-14T11:55:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 151,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 27,
+    "G": 27,
+    "F": 27,
+    "E": 27
+   }
+  },
+  {
+   "when": "2026-12-14T12:00:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 251,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 18,
+    "Q": 22,
+    "P": 22,
+    "O": 22,
+    "N": 22,
+    "M": 13,
+    "L": 10,
+    "K": 22,
+    "J": 24,
+    "I": 24,
+    "H": 24
+   }
+  },
+  {
+   "when": "2026-12-14T12:50:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 141,
+   "rows": {
+    "M": 22,
+    "L": 17,
+    "K": 19,
+    "J": 17,
+    "I": 17,
+    "H": 17,
+    "G": 17,
+    "F": 15
+   }
+  },
+  {
+   "when": "2026-12-14T13:30:00",
+   "theatre": "Bridgeport Stadium 18 & IMAX",
+   "fmt": "IMAX",
+   "good": 138,
+   "rows": {
+    "Q": 9,
+    "P": 11,
+    "O": 21,
+    "N": 19,
+    "M": 17,
+    "L": 19,
+    "K": 17,
+    "J": 19,
+    "I": 6
+   }
+  },
+  {
+   "when": "2026-12-14T13:40:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 133,
+   "rows": {
+    "I": 17,
+    "H": 18,
+    "G": 24,
+    "F": 23,
+    "E": 22,
+    "D": 29
+   }
+  },
+  {
+   "when": "2026-12-14T14:00:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 215,
+   "rows": {
+    "L": 13,
+    "K": 19,
+    "J": 24,
+    "I": 23,
+    "H": 28,
+    "G": 32,
+    "F": 37,
+    "E": 39
+   }
+  },
+  {
+   "when": "2026-12-14T14:05:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 160,
+   "rows": {
+    "I": 18,
+    "H": 31,
+    "G": 27,
+    "F": 28,
+    "E": 28,
+    "D": 28
+   }
+  },
+  {
+   "when": "2026-12-14T14:10:00",
+   "theatre": "Warrington Stadium 22 & IMAX",
+   "fmt": "IMAX",
+   "good": 200,
+   "rows": {
+    "O": 7,
+    "N": 19,
+    "M": 23,
+    "L": 22,
+    "K": 21,
+    "J": 20,
+    "I": 22,
+    "H": 22,
+    "G": 22,
+    "F": 22
+   }
+  },
+  {
+   "when": "2026-12-14T14:15:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 204,
+   "rows": {
+    "K": 20,
+    "J": 34,
+    "I": 33,
+    "H": 33,
+    "G": 32,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-14T16:00:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 151,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 27,
+    "G": 27,
+    "F": 27,
+    "E": 27
+   }
+  },
+  {
+   "when": "2026-12-14T18:40:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 180,
+   "rows": {
+    "M": 21,
+    "L": 26,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24,
+    "G": 24,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-14T18:45:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 77,
+   "rows": {
+    "H": 7,
+    "G": 18,
+    "F": 16,
+    "E": 18,
+    "D": 18
+   }
+  },
+  {
+   "when": "2026-12-14T19:00:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 253,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 18,
+    "Q": 22,
+    "P": 22,
+    "O": 22,
+    "N": 22,
+    "M": 13,
+    "L": 10,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24
+   }
+  },
+  {
+   "when": "2026-12-14T19:55:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 151,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 27,
+    "G": 27,
+    "F": 27,
+    "E": 27
+   }
+  },
+  {
+   "when": "2026-12-14T20:00:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 144,
+   "rows": {
+    "M": 22,
+    "L": 19,
+    "K": 19,
+    "J": 17,
+    "I": 17,
+    "H": 17,
+    "G": 17,
+    "F": 16
+   }
+  },
+  {
+   "when": "2026-12-14T21:20:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 176,
+   "rows": {
+    "M": 7,
+    "L": 11,
+    "K": 22,
+    "J": 6,
+    "I": 18,
+    "H": 38,
+    "G": 38,
+    "F": 36
+   }
+  },
+  {
+   "when": "2026-12-14T21:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 264,
+   "rows": {
+    "L": 13,
+    "K": 21,
+    "J": 39,
+    "I": 39,
+    "H": 39,
+    "G": 35,
+    "F": 39,
+    "E": 39
+   }
+  },
+  {
+   "when": "2026-12-14T22:45:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 180,
+   "rows": {
+    "M": 21,
+    "L": 26,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24,
+    "G": 24,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-15T10:10:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 159,
+   "rows": {
+    "I": 18,
+    "H": 30,
+    "G": 29,
+    "F": 26,
+    "E": 28,
+    "D": 28
+   }
+  },
+  {
+   "when": "2026-12-15T10:30:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 205,
+   "rows": {
+    "K": 20,
+    "J": 34,
+    "I": 34,
+    "H": 33,
+    "G": 32,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-15T10:45:00",
+   "theatre": "Waterford Lakes Stm 20 & IMAX",
+   "fmt": "IMAX",
+   "good": 253,
+   "rows": {
+    "T": 14,
+    "S": 14,
+    "R": 18,
+    "Q": 22,
+    "P": 22,
+    "O": 22,
+    "N": 22,
+    "M": 13,
+    "L": 10,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24
+   }
+  },
+  {
+   "when": "2026-12-15T10:50:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 79,
+   "rows": {
+    "H": 7,
+    "G": 18,
+    "F": 18,
+    "E": 18,
+    "D": 18
+   }
+  },
+  {
+   "when": "2026-12-15T10:50:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 145,
+   "rows": {
+    "M": 22,
+    "L": 19,
+    "K": 19,
+    "J": 17,
+    "I": 17,
+    "H": 17,
+    "G": 17,
+    "F": 17
+   }
+  },
+  {
+   "when": "2026-12-15T11:00:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 165,
+   "rows": {
+    "M": 7,
+    "L": 11,
+    "K": 22,
+    "J": 6,
+    "I": 17,
+    "H": 35,
+    "G": 34,
+    "F": 33
+   }
+  },
+  {
+   "when": "2026-12-15T13:30:00",
+   "theatre": "Bridgeport Stadium 18 & IMAX",
+   "fmt": "IMAX",
+   "good": 143,
+   "rows": {
+    "Q": 9,
+    "P": 11,
+    "O": 23,
+    "N": 19,
+    "M": 19,
+    "L": 19,
+    "K": 18,
+    "J": 19,
+    "I": 6
+   }
+  },
+  {
+   "when": "2026-12-15T13:40:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 139,
+   "rows": {
+    "I": 19,
+    "H": 13,
+    "G": 23,
+    "F": 23,
+    "E": 29,
+    "D": 32
+   }
+  },
+  {
+   "when": "2026-12-15T14:00:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 237,
+   "rows": {
+    "L": 13,
+    "K": 21,
+    "J": 30,
+    "I": 32,
+    "H": 35,
+    "G": 33,
+    "F": 36,
+    "E": 37
+   }
+  },
+  {
+   "when": "2026-12-15T14:05:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 150,
+   "rows": {
+    "I": 18,
+    "H": 25,
+    "G": 28,
+    "F": 27,
+    "E": 24,
+    "D": 28
+   }
+  },
+  {
+   "when": "2026-12-15T14:10:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 205,
+   "rows": {
+    "K": 20,
+    "J": 34,
+    "I": 34,
+    "H": 33,
+    "G": 32,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-15T14:10:00",
+   "theatre": "Warrington Stadium 22 & IMAX",
+   "fmt": "IMAX",
+   "good": 203,
+   "rows": {
+    "O": 7,
+    "N": 19,
+    "M": 23,
+    "L": 22,
+    "K": 22,
+    "J": 22,
+    "I": 22,
+    "H": 22,
+    "G": 22,
+    "F": 22
+   }
+  },
+  {
+   "when": "2026-12-16T10:10:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 158,
+   "rows": {
+    "I": 17,
+    "H": 31,
+    "G": 26,
+    "F": 28,
+    "E": 28,
+    "D": 28
+   }
+  },
+  {
+   "when": "2026-12-16T10:30:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 205,
+   "rows": {
+    "K": 20,
+    "J": 34,
+    "I": 34,
+    "H": 33,
+    "G": 32,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-16T10:50:00",
+   "theatre": "Long Beach Stadium 26 & IMAX",
+   "fmt": "IMAX",
+   "good": 78,
+   "rows": {
+    "H": 7,
+    "G": 18,
+    "F": 18,
+    "E": 18,
+    "D": 17
+   }
+  },
+  {
+   "when": "2026-12-16T10:50:00",
+   "theatre": "Downingtown Stadium 16 & IMAX",
+   "fmt": "IMAX",
+   "good": 144,
+   "rows": {
+    "M": 22,
+    "L": 19,
+    "K": 19,
+    "J": 17,
+    "I": 16,
+    "H": 17,
+    "G": 17,
+    "F": 17
+   }
+  },
+  {
+   "when": "2026-12-16T11:00:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 171,
+   "rows": {
+    "M": 7,
+    "L": 11,
+    "K": 22,
+    "J": 6,
+    "I": 15,
+    "H": 36,
+    "G": 38,
+    "F": 36
+   }
+  },
+  {
+   "when": "2026-12-16T13:40:00",
+   "theatre": "Hacienda Stadium 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 151,
+   "rows": {
+    "I": 16,
+    "H": 20,
+    "G": 28,
+    "F": 27,
+    "E": 28,
+    "D": 32
+   }
+  },
+  {
+   "when": "2026-12-16T13:45:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 147,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 27,
+    "G": 25,
+    "F": 25,
+    "E": 27
+   }
+  },
+  {
+   "when": "2026-12-16T14:00:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 241,
+   "rows": {
+    "L": 13,
+    "K": 21,
+    "J": 35,
+    "I": 31,
+    "H": 31,
+    "G": 32,
+    "F": 39,
+    "E": 39
+   }
+  },
+  {
+   "when": "2026-12-16T14:05:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 152,
+   "rows": {
+    "I": 18,
+    "H": 31,
+    "G": 27,
+    "F": 25,
+    "E": 24,
+    "D": 27
+   }
+  },
+  {
+   "when": "2026-12-16T14:10:00",
+   "theatre": "Warrington Stadium 22 & IMAX",
+   "fmt": "IMAX",
+   "good": 198,
+   "rows": {
+    "O": 7,
+    "N": 19,
+    "M": 23,
+    "L": 22,
+    "K": 22,
+    "J": 20,
+    "I": 20,
+    "H": 21,
+    "G": 22,
+    "F": 22
+   }
+  },
+  {
+   "when": "2026-12-16T14:15:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 202,
+   "rows": {
+    "K": 20,
+    "J": 32,
+    "I": 34,
+    "H": 33,
+    "G": 32,
+    "F": 20,
+    "E": 31
+   }
+  },
+  {
+   "when": "2026-12-16T14:15:00",
+   "theatre": "Atlantic Sta Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 180,
+   "rows": {
+    "M": 21,
+    "L": 26,
+    "K": 24,
+    "J": 24,
+    "I": 24,
+    "H": 24,
+    "G": 24,
+    "F": 13
+   }
+  },
+  {
+   "when": "2026-12-16T21:20:00",
+   "theatre": "Ontario Palace 22 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 176,
+   "rows": {
+    "M": 7,
+    "L": 11,
+    "K": 22,
+    "J": 6,
+    "I": 18,
+    "H": 38,
+    "G": 38,
+    "F": 36
+   }
+  },
+  {
+   "when": "2026-12-16T21:30:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 234,
+   "rows": {
+    "L": 13,
+    "K": 21,
+    "J": 32,
+    "I": 31,
+    "H": 31,
+    "G": 32,
+    "F": 37,
+    "E": 37
+   }
+  },
+  {
+   "when": "2026-12-16T21:35:00",
+   "theatre": "New Roc City Stm 18 IMAX & RPX",
+   "fmt": "IMAX",
+   "good": 149,
+   "rows": {
+    "J": 16,
+    "I": 27,
+    "H": 27,
+    "G": 25,
+    "F": 27,
+    "E": 27
+   }
+  },
+  {
+   "when": "2026-12-16T21:35:00",
+   "theatre": "Regal Opry Mills 4DX & IMAX",
+   "fmt": "70mm",
+   "good": 205,
+   "rows": {
+    "K": 20,
+    "J": 34,
+    "I": 34,
+    "H": 33,
+    "G": 32,
+    "F": 20,
+    "E": 32
+   }
+  },
+  {
+   "when": "2026-12-17T11:00:00",
+   "theatre": "Irvine Spectrum 20 IMAX & RPX",
+   "fmt": "70mm",
+   "good": 247,
+   "rows": {
+    "L": 13,
+    "K": 21,
+    "J": 33,
+    "I": 35,
+    "H": 32,
+    "G": 37,
+    "F": 37,
+    "E": 39
+   }
+  },
+  {
+   "when": "2026-12-17T11:00:00",
+   "theatre": "Regal Mall of Georgia IMAX",
+   "fmt": "70mm",
+   "good": 152,
+   "rows": {
+    "I": 18,
+    "H": 29,
+    "G": 23,
+    "F": 28,
+    "E": 26,
+    "D": 28
+   }
+  }
+ ],
+ "counts": {
+  "good": 107,
+  "shows": 111,
+  "venues": 14,
+  "shows_70mm": 60
+ }
+}
